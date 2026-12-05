@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voxel Sandbox — Pjdur</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <p class="links"><a href="./">← All posts</a></p>
+            <h1>Voxel Sandbox</h1>
+            <p class="about">December 4, 2026</p>
+        </header>
+
+        <article class="section">
+            <figure style="margin: 0 0 24px 0;">
+                <img src="voxel-sandbox-old.png" alt="Screenshot of the Voxel Sandbox" style="width: 100%; border-radius: 6px; display: block;">
+                <figcaption class="desc" style="text-align: center; margin-top: 8px;"><em>Screenshot of the Voxel Sandbox</em></figcaption>
+            </figure>
+
+            <p class="about">This is a screenshot from one of the first web games I made, specifically a voxel one. I made this after not being allowed to play games (including Minecraft). This post is a recollection of how I built it made from the <a href="https://github.com/Pjdur/voxel-sandbox-old/commits/main/" target="_blank">GitHub commit history</a> and my memories.</p>
+
+            <p class="about">So, on the 26th of July, 2026, at 11:08AM, I was bored. I was thinking of something to do to, well, cure my boredom. I then thought about Minecraft, remembered I was not allowed to play it, and decided "Why not make my own?" and so I did.</p>
+
+            <p class="about">I used Gemini to create the initial voxel world, which was made up of plain green and brown squares (no proper textures). It was also very slow. After fixing some of the initial performance holes (which included no viewport culling and drawing faces that the viewer could not even see anyway) and generally polishing the game, I created the first commit (note, there was a gap between Gemini's first version and the eventual initial commit of about 1-2 days, so the 26th of July date is a little off, but who cares...?).</p>
+
+            <p class="about">Over the next couple of days to weeks I made some changes and added new features, including:</p>
+
+            <ol class="project-list">
+                <li><span class="desc">Adding actual 16x16 block textures that I drew in Aseprite (I'd say they turned out okay)</span></li>
+                <li><span class="desc">Renaming the project from "Minecraft Clone" to "Voxel Sandbox"</span></li>
+                <li><span class="desc">Adding the ability to save/load worlds</span></li>
+                <li><span class="desc">Fixing a bug where the randomly generated on start-up terrain seed made world diffs to load incorrectly (i.e. your blocks could be under a hill, or in the sky, etc) by using a specific seed, which was... 12345.</span></li>
+                <li><span class="desc">Adding a coordinate display to see where you were (it was here when I realized ThreeJS using Y as the vertical axis, contrary to the usual Z).</span></li>
+                <li><span class="desc">Making movement relative to the player's direction (before WASD moved at specifically 90 degrees forward instead of the player's direction)</span></li>
+                <li><span class="desc">Adding the ability to click continuously to continue breaking/making blocks</span></li>
+                <li><span class="desc">Make continuous clicking slower (earlier it was too fast)</span></li>
+                <li><span class="desc">Rename game.html (the main file) to index.html so I could put the game on GitHub pages</span></li>
+            </ol>
+
+            <p class="about">And that's it majorly. Also this is my first blog post :)</p>
+        </article>
+    </main>
+
+</body>
+</html>

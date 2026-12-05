@@ -7,9 +7,10 @@
 body {
     font-family: 'Inter', -apple-system, sans-serif;
     background-color: #faf8f5; /* Warm cream background */
-    color: #2b2b2b;          /* Soft dark grey text (easier on eyes than black) */
-    line-height: 1.6;
+    color: #2b2b2b;          /* Soft dark grey text */
+    line-height: 1.65;
     padding: 60px 20px;
+    -webkit-font-smoothing: antialiased;
 }
 
 .container {
@@ -27,6 +28,7 @@ h1 {
     font-weight: 600;
     letter-spacing: -0.02em;
     margin-bottom: 8px;
+    line-height: 1.25;
 }
 
 .about {
@@ -44,7 +46,7 @@ h1 {
 }
 
 .links a:hover {
-    color: #777;
+    color: #777777;
 }
 
 /* Sections */
@@ -66,7 +68,7 @@ h2 {
     color: #444444;
 }
 
-/* Minimal Project List */
+/* Minimal Project & Post List */
 .project-list {
     list-style: none;
 }
@@ -89,4 +91,29 @@ h2 {
 .desc {
     color: #555555;
     font-size: 0.95rem;
+}
+
+/* Blog Article Additions */
+article a {
+    color: #111111;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+article ol.project-list {
+    list-style: decimal;
+    padding-left: 22px;
+    margin-bottom: 18px;
+}
+
+article ol.project-list li {
+    margin-bottom: 10px;
+}
+
+code {
+    background-color: #f0ece3;
+    border: 1px solid #e2dcd0;
+    border-radius: 4px;
+    padding: 1px 5px;
+    font-size: 0.9em;
 }
